@@ -2,10 +2,12 @@
   "compilerOptions": {
     "target": "ES2021",
     "module": "CommonJS",
-    "outDir": "./dist",
+    "outDir": "dist",
     "strict": true,
     "esModuleInterop": true,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "rootDir": "src"
   },
-  "include": ["main.ts", "renderer.ts"]
+  "include": ["src/**/*.ts"],
+  "exclude": ["dist"]
 }

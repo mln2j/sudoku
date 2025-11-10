@@ -3,8 +3,9 @@ import { ipcRenderer } from 'electron';
 function makeGrid(size = 9) {
   const container = document.getElementById('sudoku-grid');
   if (!container) return;
+
   container.innerHTML = '';
-  
+
   for (let row = 0; row < size; row++) {
     const divRow = document.createElement('div');
     divRow.className = 'row';
@@ -18,7 +19,6 @@ function makeGrid(size = 9) {
     container.appendChild(divRow);
   }
 }
-
 makeGrid();
 
 ipcRenderer.on('nova-igra', () => makeGrid());

@@ -1,0 +1,13 @@
+body { font-family: sans-serif; text-align: center; background: #fff; }
+#sudoku-grid { margin: 30px auto; display: inline-block; }
+.row { display: flex; }
+.cell {
+    width: 40px;
+    height: 40px;
+    border: 2px solid #bbb;
+    background: #fff;
+    margin: 1px;
+    text-align: center;
+    font-size: 22px;
+    border-radius: 5px;
+}
